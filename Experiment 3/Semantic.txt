@@ -1,0 +1,1 @@
+AIM : Build a department webpage using sematic HTML5 elements such as <header >, <nav> , <section> , <article> , <n side> ,<footer>.
