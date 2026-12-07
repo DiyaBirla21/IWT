@@ -1,0 +1,119 @@
+Experiment-1
+Aim: Explain client server architecture and observe http requests and responds using browser developer tool.
+
+The IT field is always changing and introducing new technologies that need to be integrated into the network. To stay ahead, IT professionals have to adapt to these changes quickly. Client-server architecture is one widely used computing model that helps organise services and resources between clients and servers.
+
+A client-server Architecture is a network-based computing structure where responsibilities and operations are distributed between clients and servers. Client-server architecture is widely used for network applications such as email, web, online banking, e-commerce, etc. In this blog, we will explore client-server architecture, components, types with examples, and how it works.
+
+What is Client-server Architecture?
+Client-server architecture refers to a computing model in which clients request services or resources and servers process those requests and provide responses.The client and server can run on the same machine or on different devices connected through a network.
+1) Client: A client is an application or device that requests a service from a server. Requests may involve retrieving data, storing information, performing calculations or accessing other functionality.
+
+2) Server: A server is a program or computer that receives and processes client requests. It may retrieve information, perform calculations, access databases or provide other services before returning a response. 
+
+Communication between servers and clients takes place using defined protocols. Depending on the service, these can include Hypertext Transfer Protocol Secure (HTTPS) or Hypertext Transfer Protocol (HTTP) for web communication, Simple Mail Transfer Protocol (SMTP) for email and File Transfer Protocol (FTP) for file transfer.
+Components of Client-server Architecture
+Client-server architecture can involve several components working together to exchange requests, process information and return responses. These components are:
+1) Client: A client device or software that requests services from a server. Clients are consumer-facing and often include web browsers, mobile applications, or desktop applications that people can interact with. They communicate with the server to retrieve data, make transactions, or perform other tasks by delegating that responsibility to the server. 
+
+2) Server: A server is a computer or program that offers services or solutions to clients over a network. Servers handle processing of client requests, which includes tasks like file storage, database access, and application hosting, along with backend activities like computations, data management, and business logic, significantly reducing what clients need to handle. 
+
+3) Network: This serves as the channel through which clients and servers are connected for data transfer between them. Networks range from local area networks (LAN) within a single building to wide area networks (WAN) and the internet, which can span countries. It acts as the intermediary, facilitating the interchange of requests and responses between the clients and servers, which influences the speed and reliability of these interactions. 
+
+Client-Server Architecture depends on three main components that need to work together for it to function. These components are:
+4) Protocol: Protocols are rules that define how data is exchanged between clients and servers, ensuring communication is orderly, secure, and understandable. Common protocols include HTTP or HTTPS for web services, FTP for file transfers, and SMTP for email. They help bridge communication between different systems, independent of their technology stack.
+
+5) Middleware: Middleware acts as a bridge between different applications, services or system components, helping them communicate and exchange data. It can perform tasks such as authentication, data translation and message queuing, simplifying interactions within Client-server systems and supporting integration and scalability.
+
+6) Application Logic: Application logic is the code and processes that determine how a server responds to client requests, involving business rules, big data processing, and workflows on the server side. It ensures the server correctly interprets client requests, performs necessary calculations or data manipulations, and delivers appropriate responses.
+Characteristics of Client-server Architecture
+Client-server architecture has several characteristics that distinguish how clients and servers interact:
+
+1) Separate Roles: Clients typically initiate requests, while servers provide services or resources in response. 
+
+2) Network-based Communication: Clients and servers commonly communicate across a network using defined protocols. 
+
+3) Different Hardware and Software: Client and server machines can have different hardware, operating systems and software requirements. 
+
+4) Centralised Service Provision: A server can provide resources or services to multiple clients. 
+
+5) Scalability: Depending on the design, capacity can be increased by adding resources, servers or distributing workloads. 
+
+6) Protocol-based Communication: Clients and servers use communication protocols to exchange requests and responses.
+How Does Client-server Architecture Work?
+Client-server architecture generally follows a request-response process:
+
+Step 1: Client Sends a Request
+The client shares a request with the server through the network. This request could be a query, command or message.
+
+Step 2: Server Processes the Request
+The server receives the request and assesses it according to its application logic and available data. It may access its own resources, databases or other services to fulfil the request.
+
+Step 3: Server Sends a Response
+After processing the request, the server sends a response to the client. The response could contain requested data, an acknowledgement or an error message.
+
+Step 4: Client Processes the Response
+The client gets the response and displays the result to the user or performs another action based on the information received. 
+
+Here's a Simple Client-Server Flow
+For example, when a user requests a webpage, the browser acts as the client and sends an HTTP or HTTPS request. The web server assesses the request and then returns the required content to the browser.
+Client â†’ Request â†’ Network â†’ Server â†’ Processing â†’ Response â†’ Client
+
+Examples of Client-server Architecture
+Client-server architecture appears in many digital services used every day. Common examples include:
+
+1) Email Servers: Email systems use servers to send, receive, store and route messages between users and mail systems. Email clients communicate with these servers to access and manage messages.
+
+2) File Servers: File servers provide centralised file storage that can be accessed by authorised clients over a network. This allows multiple users or applications to work with centrally stored resources.
+3) Web Servers: Web browsing is a familiar example of client-server architecture. A simplified interaction works as follows:
+
+a) A user enters a URL into a browser. 
+
+b) The system resolves the relevant domain name to an IP address, typically using DNS.
+
+c) The browser establishes the necessary connection and sends an HTTP or HTTPS request. 
+
+d) The server processes the request. 
+
+e) The server returns the requested content or response. 
+
+f) The browser processes the response and presents the result to the user.
+
+Types of Client-server Architecture
+There are different ways to classify client-server Architecture, including by the number of tiers and by how processing responsibilities are distributed between the client and server. Some of the common types are:
+1) One-tier Architecture
+A one-tier architecture is a self-contained application where the user interface, application logic and data management are contained within a single tier, typically on the same system. Unlike conventional client-server Architecture, it does not require separate networked client and server roles, but it is often included when comparing tier-based application architectures.
+
+2) Two-tier Architecture
+This basic client-server architecture involves direct communication between the client and server without an intermediate application tier. The client typically manages the User Interface (UI) and may handle business logic, while the server provides data services. 
+
+An example is a desktop application communicating directly with a database server to retrieve or update data. It can be easy to implement, but scalability, network traffic and security can become challenges as the system grows.
+3) Three-tier Architecture
+Presentation layer â†’ Application/business logic layer â†’ Data layer
+A more complex Client-server setup that separates the system into three tiers: the presentation tier, application or business logic tier and data tier. The presentation tier handles the User Interface (UI), the application tier processes business logic and the data tier stores and manages application data. 
+
+An example is an online banking system where the client is a web browser, the application server processes and validates transactions, and the data tier stores account data. This architecture improves scalability, performance, and security but increases complexity and cost.
+4) N-tier Architecture
+N-tier, or multitier, architecture distributes application functionality across multiple tiers. It can extend the basic three-tier model with additional tiers, allowing greater scalability, flexibility and modularity. Each tier can be distributed across different machines or networks and updated independently. 
+
+An example is an e-commerce system with a web browser displaying the product catalogue, a web server handling HTTP requests, an application server processing business logic, and a database storing product information. While suitable for complex systems, it requires more resources and management.
+
+5) Thin-client Architecture
+In this architecture, the client has limited functionality and relies heavily on the server for processing and data storage. The client primarily handles the User Interface (UI) and sends inputs to the server, which performs most of the processing and returns the results.
+
+An example is Google Docs, where the client is a web browser accessing the document editor while the server stores and updates data in the cloud. This architecture reduces client-side hardware costs, maintenance, and security risks but increases network dependency, bandwidth usage, and server load.
+
+Advantages and Disadvantages of Client-server Architecture
+Client-server architecture has some advantages and drawbacks, depending on the requirements and constraints of the system. 
+
+Advantages
+Some of the advantages are:
+
+1) It can centralise the management of data and services, making resources easier to maintain, update and secure. Depending on the system design, data and services may also be distributed across multiple servers.
+2) It is cost-efficient, as it requires fewer hardware and software resources on the client side. The client only needs a network connection and an application or web browser to access the server
+Disadvantages
+Some of the disadvantages are:
+
+1) Servers can become performance bottlenecks or single points of failure if capacity, scalability and redundancy are not properly planned. If an essential server becomes overloaded or unavailable without failover mechanisms, clients may experience slowdowns or service interruptions.
+
+2) It has high network dependency, as it relies on the network connection between the client and the server. If the network is slow or disrupted, the system may experience delays or errors..
